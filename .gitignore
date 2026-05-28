@@ -1,0 +1,42 @@
+# --- secrets ---------------------------------------------------------------
+.env
+.env.local
+.env.*.local
+CRED.md
+
+# --- generated / runtime ---------------------------------------------------
+storage/uploads/
+storage/thumbs/
+storage/logs/
+!storage/uploads/.gitkeep
+!storage/thumbs/.gitkeep
+!storage/logs/.gitkeep
+
+# --- Claude / AI assistant artefacts --------------------------------------
+.claude/
+CLAUDE.local.md
+.cursor/
+.aider*
+
+# --- IDE / editor ----------------------------------------------------------
+.vscode/
+.idea/
+*.code-workspace
+*.iml
+
+# --- OS junk ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# --- PHP / composer (if added later) ---------------------------------------
+vendor/
+composer.lock
+
+# --- misc backups ----------------------------------------------------------
+*~
+*.bak
+*.swp
+*.orig
