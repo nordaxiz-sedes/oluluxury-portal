@@ -16,7 +16,7 @@
                 <li class="page-list-item">
                     <span class="page-list-title"><?= e((string)$p['title']) ?></span>
                     <span class="page-list-meta">Updated <?= e((string)$p['updated_at']) ?></span>
-                    <a class="btn btn-secondary btn-sm" href="<?= e(url('/pages/' . $p['slug'])) ?>">Edit</a>
+                    <a class="btn btn-secondary btn-sm" href="<?= e(url('/pages/edit?slug=' . $p['slug'])) ?>">Edit</a>
                 </li>
             <?php endforeach; ?>
         </ul>
